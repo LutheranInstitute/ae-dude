@@ -1,0 +1,8 @@
+build/
+frames/
+pframes/
+nseg/
+*.npz
+*.npy
+__pycache__/
+exports/_neon_frame.png
