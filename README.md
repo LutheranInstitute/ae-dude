@@ -86,11 +86,10 @@ Los comandos de ffmpeg para extraer cuadros y codificar MP4/GIF en `rebuild.sh` 
 
 ## Licencia
 
-> **Pendiente de confirmación de Yael Méndez.**
-
-- Código (`tools/`, el JavaScript de `neon/ae-logo-neon-live.html` e `index.html`): **GPL-3.0** — ver [`LICENSE`](LICENSE).
-- Obras (imágenes, videos, SVG, datos de trazos): **CC BY-SA 4.0** — ver [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).
-- **Marca:** el æ dude identifica los proyectos de Yael Méndez. La licencia de las obras no da permiso de usarlo como logo de otro proyecto ni de sugerir respaldo o afiliación (detalles en `LICENSE-ASSETS.md`).
+- Código (`tools/`, el JavaScript de `neon/ae-logo-neon-live.html` e `index.html`): **MIT** — ver [`LICENSE`](LICENSE).
+- Obras (imágenes, videos, SVG, datos de trazos): **CC BY 4.0** — ver [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md). Atribución: `æ dude · Yael Méndez · Lutheran Institute`.
+- **Marca:** el æ dude identifica los proyectos de Yael Méndez. Usar la imagen es libre bajo CC BY; solo no presentes la obra de un tercero como si fuera de Yael o del Instituto (detalles en `LICENSE-ASSETS.md`).
+- **#OPENSOURCEWARE:** MIT es la punta del iceberg; una licencia OPENSOURCEWARE propia está prevista y se ofrecerá además, sin revocar estas libertades — ver [`OPENSOURCEWARE.md`](OPENSOURCEWARE.md).
 - Tipografías de la galería: Nimbus Sans Narrow Bold (URW, AGPL-3.0 con excepción de fuentes) y JetBrains Mono (OFL-1.1).
 
 ---

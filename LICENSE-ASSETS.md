@@ -1,27 +1,28 @@
 # Licencia de las obras · Artwork license
 
-> **Pendiente de confirmación de Yael Méndez · Pending Yael Méndez's confirmation.**
-> Esta licencia es una propuesta hasta que Yael la confirme. · This license is a proposal until Yael confirms it.
+**Obras / Artwork:** todo lo que está en `source/`, `clone/`, `picasso/`, `neon/` (excepto el código JavaScript dentro de `neon/ae-logo-neon-live.html`, que va bajo MIT como `tools/`), `exports/`, `data/`, `favicon.svg` y `favicon.ico`.
 
-**Obras / Artwork:** todo lo que está en `source/`, `clone/`, `picasso/`, `neon/` (excepto el código JavaScript dentro de `neon/ae-logo-neon-live.html`, que va bajo GPL-3.0 como `tools/`), `exports/`, `data/`, `favicon.svg` y `favicon.ico`.
+© 2026 Yael Méndez (Yæl Méndez) · Lutheran Institute · #OSW / OPENSOURCEWARE
 
-© 2026 Yael Méndez (Yæl Méndez) · #OSW / OPENSOURCEWARE
+Licenciado bajo **Creative Commons Atribución 4.0 Internacional (CC BY 4.0)**.
+Licensed under **Creative Commons Attribution 4.0 International (CC BY 4.0)**.
+https://creativecommons.org/licenses/by/4.0/
 
-Licenciado bajo **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
-Licensed under **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**.
-https://creativecommons.org/licenses/by-sa/4.0/
+Atribución · Attribution: `æ dude · Yael Méndez · Lutheran Institute` (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
 
-Atribución sugerida · Suggested attribution: `æ dude — Yael Méndez, CC BY-SA 4.0`
+El código (`tools/`, el JavaScript de `neon/ae-logo-neon-live.html` e `index.html`) va bajo MIT: ver [`LICENSE`](LICENSE). · The code is under MIT: see [`LICENSE`](LICENSE). Sobre #OPENSOURCEWARE · About #OPENSOURCEWARE: [`OPENSOURCEWARE.md`](OPENSOURCEWARE.md).
 
-## Uso de la marca · Use of the mark (pendiente · pending)
+## La marca · The mark
 
-El **æ dude** (la ligadura æ sobre el joven de perfil con sudadera, en marco redondeado) identifica los proyectos de Yael Méndez (#OSW, æ, æl.net y el Instituto). La licencia CC BY-SA cubre los derechos de autor de los archivos; **no** concede permiso para usar el æ dude como marca, logotipo o insignia de otro proyecto, producto o servicio, ni de forma que sugiera respaldo o afiliación con Yael Méndez. Hablar *de* los proyectos de Yael, enlazarlos o reseñarlos usando el logo está bien.
+El **æ dude** (la ligadura æ sobre el joven de perfil con sudadera, en marco redondeado) identifica los proyectos de Yael Méndez (#OSW, æ, æl.net y el Instituto Luterano). Usar la imagen es libre bajo CC BY 4.0, con la atribución de arriba. Lo único que se pide: no presentes la obra de un tercero como si fuera de Yael Méndez o del Instituto.
 
-The **æ dude** (the æ ligature over the young person in profile wearing a hoodie, in a rounded frame) identifies Yael Méndez's projects (#OSW, æ, æl.net and the Institute). CC BY-SA covers the copyright in the files; it does **not** grant permission to use the æ dude as the mark, logo or badge of another project, product or service, or in a way that suggests endorsement by or affiliation with Yael Méndez. Referring to, linking to or reviewing Yael's projects with the logo is fine.
+The **æ dude** (the æ ligature over the young person in profile wearing a hoodie, in a rounded frame) identifies Yael Méndez's projects (#OSW, æ, æl.net and the Lutheran Institute). Using the image is free under CC BY 4.0, with the attribution above. The one ask: don't present a third party's work as Yael Méndez's or the Institute's.
+
+Las reglas de uso del logo en el README (espacio libre, tamaño mínimo, colores) son **una propuesta**, no condiciones de la licencia. · The logo usage rules in the README (clear space, minimum size, colours) are **a proposal**, not license conditions.
 
 ---
 
-Attribution-ShareAlike 4.0 International
+Attribution 4.0 International
 
 =======================================================================
 
@@ -77,18 +78,16 @@ exhaustive, and do not form part of our licenses.
 
 =======================================================================
 
-Creative Commons Attribution-ShareAlike 4.0 International Public
-License
+Creative Commons Attribution 4.0 International Public License
 
 By exercising the Licensed Rights (defined below), You accept and agree
 to be bound by the terms and conditions of this Creative Commons
-Attribution-ShareAlike 4.0 International Public License ("Public
-License"). To the extent this Public License may be interpreted as a
-contract, You are granted the Licensed Rights in consideration of Your
-acceptance of these terms and conditions, and the Licensor grants You
-such rights in consideration of benefits the Licensor receives from
-making the Licensed Material available under these terms and
-conditions.
+Attribution 4.0 International Public License ("Public License"). To the
+extent this Public License may be interpreted as a contract, You are
+granted the Licensed Rights in consideration of Your acceptance of
+these terms and conditions, and the Licensor grants You such rights in
+consideration of benefits the Licensor receives from making the
+Licensed Material available under these terms and conditions.
 
 
 Section 1 -- Definitions.
@@ -107,11 +106,7 @@ Section 1 -- Definitions.
      and Similar Rights in Your contributions to Adapted Material in
      accordance with the terms and conditions of this Public License.
 
-  c. BY-SA Compatible License means a license listed at
-     creativecommons.org/compatiblelicenses, approved by Creative
-     Commons as essentially the equivalent of this Public License.
-
-  d. Copyright and Similar Rights means copyright and/or similar rights
+  c. Copyright and Similar Rights means copyright and/or similar rights
      closely related to copyright including, without limitation,
      performance, broadcast, sound recording, and Sui Generis Database
      Rights, without regard to how the rights are labeled or
@@ -119,33 +114,29 @@ Section 1 -- Definitions.
      specified in Section 2(b)(1)-(2) are not Copyright and Similar
      Rights.
 
-  e. Effective Technological Measures means those measures that, in the
+  d. Effective Technological Measures means those measures that, in the
      absence of proper authority, may not be circumvented under laws
      fulfilling obligations under Article 11 of the WIPO Copyright
      Treaty adopted on December 20, 1996, and/or similar international
      agreements.
 
-  f. Exceptions and Limitations means fair use, fair dealing, and/or
+  e. Exceptions and Limitations means fair use, fair dealing, and/or
      any other exception or limitation to Copyright and Similar Rights
      that applies to Your use of the Licensed Material.
 
-  g. License Elements means the license attributes listed in the name
-     of a Creative Commons Public License. The License Elements of this
-     Public License are Attribution and ShareAlike.
-
-  h. Licensed Material means the artistic or literary work, database,
+  f. Licensed Material means the artistic or literary work, database,
      or other material to which the Licensor applied this Public
      License.
 
-  i. Licensed Rights means the rights granted to You subject to the
+  g. Licensed Rights means the rights granted to You subject to the
      terms and conditions of this Public License, which are limited to
      all Copyright and Similar Rights that apply to Your use of the
      Licensed Material and that the Licensor has authority to license.
 
-  j. Licensor means the individual(s) or entity(ies) granting rights
+  h. Licensor means the individual(s) or entity(ies) granting rights
      under this Public License.
 
-  k. Share means to provide material to the public by any means or
+  i. Share means to provide material to the public by any means or
      process that requires permission under the Licensed Rights, such
      as reproduction, public display, public performance, distribution,
      dissemination, communication, or importation, and to make material
@@ -153,13 +144,13 @@ Section 1 -- Definitions.
      public may access the material from a place and at a time
      individually chosen by them.
 
-  l. Sui Generis Database Rights means rights other than copyright
+  j. Sui Generis Database Rights means rights other than copyright
      resulting from Directive 96/9/EC of the European Parliament and of
      the Council of 11 March 1996 on the legal protection of databases,
      as amended and/or succeeded, as well as other essentially
      equivalent rights anywhere in the world.
 
-  m. You means the individual or entity exercising the Licensed Rights
+  k. You means the individual or entity exercising the Licensed Rights
      under this Public License. Your has a corresponding meaning.
 
 
@@ -205,13 +196,7 @@ Section 2 -- Scope.
                Licensed Rights under the terms and conditions of this
                Public License.
 
-            b. Additional offer from the Licensor -- Adapted Material.
-               Every recipient of Adapted Material from You
-               automatically receives an offer from the Licensor to
-               exercise the Licensed Rights in the Adapted Material
-               under the conditions of the Adapter's License You apply.
-
-            c. No downstream restrictions. You may not offer or impose
+            b. No downstream restrictions. You may not offer or impose
                any additional or different terms or conditions on, or
                apply any Effective Technological Measures to, the
                Licensed Material if doing so restricts exercise of the
@@ -293,24 +278,9 @@ following conditions.
           information required by Section 3(a)(1)(A) to the extent
           reasonably practicable.
 
-  b. ShareAlike.
-
-     In addition to the conditions in Section 3(a), if You Share
-     Adapted Material You produce, the following conditions also apply.
-
-       1. The Adapter's License You apply must be a Creative Commons
-          license with the same License Elements, this version or
-          later, or a BY-SA Compatible License.
-
-       2. You must include the text of, or the URI or hyperlink to, the
-          Adapter's License You apply. You may satisfy this condition
-          in any reasonable manner based on the medium, means, and
-          context in which You Share Adapted Material.
-
-       3. You may not offer or impose any additional or different terms
-          or conditions on, or apply any Effective Technological
-          Measures to, Adapted Material that restrict exercise of the
-          rights granted under the Adapter's License You apply.
+       4. If You Share Adapted Material You produce, the Adapter's
+          License You apply must not prevent recipients of the Adapted
+          Material from complying with this Public License.
 
 
 Section 4 -- Sui Generis Database Rights.
@@ -325,8 +295,7 @@ apply to Your use of the Licensed Material:
   b. if You include all or a substantial portion of the database
      contents in a database in which You have Sui Generis Database
      Rights, then the database in which You have Sui Generis Database
-     Rights (but not its individual contents) is Adapted Material,
-     including for purposes of Section 3(b); and
+     Rights (but not its individual contents) is Adapted Material; and
 
   c. You must comply with the conditions in Section 3(a) if You Share
      all or a substantial portion of the contents of the database.

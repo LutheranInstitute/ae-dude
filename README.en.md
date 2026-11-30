@@ -86,11 +86,10 @@ The ffmpeg commands in `rebuild.sh` for frame extraction and MP4/GIF encoding we
 
 ## License
 
-> **Pending Yael Méndez's confirmation.**
-
-- Code (`tools/`, the JavaScript in `neon/ae-logo-neon-live.html`, and `index.html`): **GPL-3.0** — see [`LICENSE`](LICENSE).
-- Artwork (images, videos, SVGs, stroke data): **CC BY-SA 4.0** — see [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md).
-- **Mark:** the æ dude identifies Yael Méndez's projects. The artwork license grants no permission to use it as another project's logo or to suggest endorsement or affiliation (details in `LICENSE-ASSETS.md`).
+- Code (`tools/`, the JavaScript in `neon/ae-logo-neon-live.html`, and `index.html`): **MIT** — see [`LICENSE`](LICENSE).
+- Artwork (images, videos, SVGs, stroke data): **CC BY 4.0** — see [`LICENSE-ASSETS.md`](LICENSE-ASSETS.md). Attribution: `æ dude · Yael Méndez · Lutheran Institute`.
+- **Mark:** the æ dude identifies Yael Méndez's projects. Using the image is free under CC BY; just don't present a third party's work as Yael's or the Institute's (details in `LICENSE-ASSETS.md`).
+- **#OPENSOURCEWARE:** MIT is the tip of the iceberg; an own OPENSOURCEWARE license is planned and will be offered in addition, never revoking these freedoms — see [`OPENSOURCEWARE.md`](OPENSOURCEWARE.md).
 - Gallery fonts: Nimbus Sans Narrow Bold (URW, AGPL-3.0 with font exception) and JetBrains Mono (OFL-1.1).
 
 ---
